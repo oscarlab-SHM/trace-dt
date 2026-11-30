@@ -22,4 +22,4 @@ Three questions frame the day:
 - Where can AI agents safely take part in monitoring and maintenance decisions?
 - Which shared software would move the whole field forward?
 
-Would you like to take part? Use the Register button, or [get in touch](contact.html).
+It will be held in Glasgow in Autumn 2027. [See the full plan for the day](idea-factory.html), or [get in touch](contact.html).

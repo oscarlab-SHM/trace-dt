@@ -11,3 +11,5 @@ Email: [basuraj.bhowmik@strath.ac.uk](mailto:basuraj.bhowmik@strath.ac.uk)
 
 Department of Civil and Environmental Engineering  
 University of Strathclyde, Glasgow, United Kingdom
+
+[Staff profile](https://www.strath.ac.uk/staff/bhowmikbasurajdr/) · [ORCID](https://orcid.org/0000-0001-7782-513X)

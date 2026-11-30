@@ -9,7 +9,7 @@ The fellow, the partners who convene and support the work, and the communities i
 
 ### Dr Basuraj Bhowmik
 
-![Dr Basuraj Bhowmik](images/people/photo-placeholder.svg){: .portrait}
+![Dr Basuraj Bhowmik](images/people/basuraj-bhowmik.jpg){: .portrait}
 
 **Fellow and Principal Investigator.** Lecturer in Structural Health Monitoring, University of Strathclyde, and Director of the OSCAR Group (Online Structural Control and Monitoring). [ORCID](https://orcid.org/0000-0001-7782-513X)
 

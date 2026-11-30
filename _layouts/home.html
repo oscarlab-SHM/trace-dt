@@ -1,7 +1,6 @@
 ---
 layout: base
 ---
-{% assign reg = site.register_url %}{% if reg == "" or reg == nil %}{% assign reg = "contact.html" %}{% assign reg_ext = false %}{% else %}{% assign reg_ext = true %}{% endif %}
 <!-- ===== Interactive demonstrator hero: draggable bridge digital twin ===== -->
 <section class="demo-hero"><div class="wrap demo-grid">
   <div class="demo-intro">
@@ -9,7 +8,7 @@ layout: base
     <h1>{{ page.headline }}</h1>
     <p class="lede">{{ page.intro }}</p>
     <div class="demo-cta">
-      <a class="btn solid" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
+      <a class="btn solid" href="idea-factory.html">About the Idea Factory</a>
       <a class="btn ghost" href="participants.html">About the fellowship</a>
     </div>
   </div>
@@ -46,9 +45,9 @@ layout: base
   </main>
   <aside class="rail">
     <div class="rail-cta">
-      <h2>Join the Idea Factory</h2>
-      <p>Engineers, research software developers and asset owners are all welcome.</p>
-      <a class="btn solid block" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
+      <h2>The Idea Factory</h2>
+      <p>An in-person day in Glasgow, Autumn 2027, for engineers, research software developers and asset owners.</p>
+      <a class="btn solid block" href="idea-factory.html">Read more</a>
     </div>
     <div class="rail-card">
       <h3>At a glance</h3>
@@ -70,7 +69,18 @@ layout: base
 <section class="wrap"><div class="cta-band">
   <div>
     <h2>Help shape the agenda</h2>
-    <p>We are looking for engineers, research software developers and asset owners to join the TRACE-DT Idea Factory in Glasgow.</p>
+    <p>The TRACE-DT Idea Factory brings engineers, research software developers and asset owners together in Glasgow. Get in touch to find out more.</p>
   </div>
-  <a class="btn solid" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
+  <a class="btn solid" href="contact.html">Get in touch</a>
 </div></section>
+
+<section class="wrap partners">
+  <h2 class="partners-head">Hosted, funded and supported by</h2>
+  <ul class="partners-row">
+    <li>University of Strathclyde</li>
+    <li>CoSeC, STFC Scientific Computing</li>
+    <li>Institute for Future Cities</li>
+    <li>CCP-DCM</li>
+    <li>CCP-WSI</li>
+  </ul>
+</section>

@@ -159,3 +159,18 @@ img.portrait { float: right; width: 160px; margin: 6px 0 16px 24px; border-radiu
 /* Footer */
 .site-foot { border-top: 1px solid var(--line); margin-top: 12px; }
 .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 24px; font-size: 0.9rem; color: var(--soft); }
+
+/* ===== Idea Factory: shape of the day ===== */
+.io-day { display: grid; gap: 0; margin: 18px 0 8px; border-top: 1px solid var(--line); }
+.io-day > div { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.io-when { font: 700 0.95rem var(--head); color: var(--hi); text-transform: uppercase; letter-spacing: 0.04em; }
+.io-what { color: var(--text); }
+@media (max-width: 620px) { .io-day > div { grid-template-columns: 1fr; gap: 4px; } }
+
+/* ===== Partner / credibility band ===== */
+.partners { padding: 30px 0 46px; text-align: center; }
+.partners-head { font-size: 0.95rem; font-weight: 700; color: var(--soft); text-transform: uppercase; letter-spacing: 0.08em; border: 0; padding: 0; margin: 0 0 16px; }
+.partners-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 34px; }
+.partners-row li { font: 600 1.05rem var(--head); color: var(--strath); position: relative; }
+.partners-row li + li::before { content: ""; position: absolute; left: -18px; top: 50%; width: 5px; height: 5px; margin-top: -2px; border-radius: 50%; background: var(--grey); }
+@media (max-width: 620px) { .partners-row { gap: 10px 20px; } .partners-row li + li::before { display: none; } }

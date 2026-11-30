@@ -8,6 +8,12 @@ tagline: "Trustworthy, Real-time and Agentic Digital Twins for Infrastructure"
 fellow: "Dr Basuraj Bhowmik"
 email: "basuraj.bhowmik@strath.ac.uk"
 
+# Public address of the site, used for social share cards.
+# Change these if you move the site to a custom domain.
+url: "https://oscarlab-shm.github.io"
+baseurl: "/trace-dt"
+description: "A CoSeC Fellowship at the University of Strathclyde building trustworthy, real-time and agentic digital twins for infrastructure."
+
 # The "Register your interest" button link.
 # Paste your Google Form link between the quotes (see README for how to make one).
 # It is empty for now, so the button is shown but has no target until you add a link.
@@ -44,6 +50,8 @@ rail_links:
 nav:
   - title: "Home"
     url: "index.html"
+  - title: "Idea Factory"
+    url: "idea-factory.html"
   - title: "Participants"
     url: "participants.html"
   - title: "News"
@@ -57,5 +65,13 @@ nav:
 #  Technical settings. No need to change anything below.
 # ----------------------------------------------------------
 markdown: kramdown
+
+# Every page uses the default layout unless its own front matter says otherwise.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
 exclude:
   - README.md
