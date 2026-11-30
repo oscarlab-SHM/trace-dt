@@ -1,4 +1,5 @@
 ---
+layout: default
 title: "Idea Factory"
 ---
 # The TRACE-DT Idea Factory

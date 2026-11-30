@@ -65,13 +65,5 @@ nav:
 #  Technical settings. No need to change anything below.
 # ----------------------------------------------------------
 markdown: kramdown
-
-# Every page uses the default layout unless its own front matter says otherwise.
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
-
 exclude:
   - README.md
