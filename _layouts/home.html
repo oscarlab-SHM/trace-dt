@@ -1,6 +1,7 @@
 ---
 layout: base
 ---
+{% assign reg = site.register_url %}{% if reg == "" or reg == nil %}{% assign reg = "contact.html" %}{% assign reg_ext = false %}{% else %}{% assign reg_ext = true %}{% endif %}
 <!-- ===== Interactive demonstrator hero: draggable bridge digital twin ===== -->
 <section class="demo-hero"><div class="wrap demo-grid">
   <div class="demo-intro">
@@ -8,7 +9,7 @@ layout: base
     <h1>{{ page.headline }}</h1>
     <p class="lede">{{ page.intro }}</p>
     <div class="demo-cta">
-      <a class="btn solid" href="{{ site.register_url }}">Register your interest</a>
+      <a class="btn solid" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
       <a class="btn ghost" href="participants.html">About the fellowship</a>
     </div>
   </div>
@@ -47,7 +48,7 @@ layout: base
     <div class="rail-cta">
       <h2>Join the Idea Factory</h2>
       <p>Engineers, research software developers and asset owners are all welcome.</p>
-      <a class="btn solid block" href="{{ site.register_url }}">Register your interest</a>
+      <a class="btn solid block" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
     </div>
     <div class="rail-card">
       <h3>At a glance</h3>
@@ -71,5 +72,5 @@ layout: base
     <h2>Help shape the agenda</h2>
     <p>We are looking for engineers, research software developers and asset owners to join the TRACE-DT Idea Factory in Glasgow.</p>
   </div>
-  <a class="btn solid" href="{{ site.register_url }}">Register your interest</a>
+  <a class="btn solid" href="{{ reg }}"{% if reg_ext %} target="_blank" rel="noopener"{% endif %}>Register your interest</a>
 </div></section>

@@ -11,7 +11,7 @@ The fellow, the partners who convene and support the work, and the communities i
 
 ![Dr Basuraj Bhowmik](images/people/photo-placeholder.svg){: .portrait}
 
-**Fellow and Principal Investigator.** Lecturer in Structural Health Monitoring, University of Strathclyde, and Director of the OSCAR Lab (Online Structural Control and Monitoring). [ORCID](https://orcid.org/0000-0001-7782-513X)
+**Fellow and Principal Investigator.** Lecturer in Structural Health Monitoring, University of Strathclyde, and Director of the OSCAR Group (Online Structural Control and Monitoring). [ORCID](https://orcid.org/0000-0001-7782-513X)
 
 His research builds real-time methods that track how structures behave and flag damage as it happens, and extends them into physics-informed digital twins and agentic AI for infrastructure. He leads TRACE-DT and convenes its Idea Factory.
 
